@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade / Privacy Policy — Oriens</title>
+  <style>
+    :root { --bg: #F6F1E7; --ink: #1C1814; --muted: #5A5045; --gold: #9A6B24; --line: #DDD3C2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 24px 72px; }
+    h1 { font-family: Georgia, serif; font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-family: Georgia, serif; font-size: 1.35rem; margin: 32px 0 10px; color: var(--gold); }
+    p, li { color: var(--ink); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 28px; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — Oriens</h1>
+    <p class="meta">Última atualização: 17 de dezembro de 2026 · Aplicativo: <strong>Oriens</strong> (<code>app.oriens.bible</code>) · Contato: <a href="mailto:privacidade@oriens.bible">privacidade@oriens.bible</a></p>
+
+    <h2>1. Princípio: seus dados ficam no seu aparelho</h2>
+    <p>O <strong>Oriens</strong> foi projetado como um aplicativo <em>offline-first</em>. Seus destaques, anotações, diário espiritual, planos de leitura, cartões de memorização e histórico de leitura são armazenados localmente em banco de dados SQLite (<code>emmaus.db</code>) no seu dispositivo. Nós <strong>não</strong> vendemos dados, <strong>não</strong> exibimos anúncios e <strong>não</strong> rastreamos você entre aplicativos.</p>
+
+    <h2>2. Quais dados podem ser processados</h2>
+    <ul>
+      <li><strong>Modo 100% offline (padrão):</strong> nenhum dado pessoal sai do dispositivo. Você pode exportar seu acervo em JSON ou Markdown ou apagar todos os dados locais em dois toques em <em>Ajustes → Apagar dados</em>.</li>
+      <li><strong>Backup do Android:</strong> as regras de backup do sistema preservam seu banco SQLite local para evitar perda de notas ao trocar de aparelho e excluem explicitamente chaves/segredos criptografados (<code>FlutterSecureStorage</code>).</li>
+      <li><strong>Permissão de microfone (<code>RECORD_AUDIO</code>):</strong> solicitada apenas quando você toca no microfone na busca por voz ou na prática falada de memorização. O reconhecimento usa o motor nativo do sistema operacional; o Oriens nunca grava em segundo plano nem envia áudio para servidores próprios.</li>
+      <li><strong>Assinatura opcional Oriens+ (Google Play Billing / RevenueCat):</strong> se você assinar o Oriens+, o Google Play e o provedor de assinaturas (RevenueCat) processam o histórico de compras e um identificador anônimo aleatório (UUID v4) gerado no aparelho para validar e restaurar o acesso. Nenhum dado de cartão de crédito passa pelo Oriens.</li>
+      <li><strong>Telemetria anônima opcional (desligada por padrão):</strong> somente se você ativar manualmente o interruptor <em>Telemetria anônima</em> em <em>Ajustes</em>, o app envia relatórios técnicos de erro (Sentry) e contadores agregados de uso (PostHog UE, <code>eu.i.posthog.com</code>) com um ID aleatório sem dados pessoais. Notas, diário, orações, e-mails e textos lidos são bloqueados e sanitizados antes de qualquer envio. Ao desativar o interruptor, o ID anônimo e a fila local são apagados imediatamente.</li>
+    </ul>
+
+    <h2>3. Seus direitos (LGPD — Lei nº 13.709/2018 e GDPR)</h2>
+    <p>Você tem direito de acesso, portabilidade (exportação JSON/Markdown no app), revogação de consentimento (interruptor em Ajustes) e exclusão definitiva (botão de exclusão em Ajustes ou solicitação via <a href="mailto:privacidade@oriens.bible">privacidade@oriens.bible</a>).</p>
+
+    <h2>4. Crianças e classificação etária</h2>
+    <p>O Oriens é um aplicativo educacional e de leitura bíblica adequado para todas as idades e não coleta intencionalmente dados pessoais identificáveis de crianças.</p>
+
+    <hr />
+
+    <h1>Privacy Policy (English Summary)</h1>
+    <p class="meta">Effective: December 17, 2026 · App: <strong>Oriens</strong> (<code>app.oriens.bible</code>)</p>
+    <ul>
+      <li><strong>Local-first by default:</strong> highlights, notes, journal entries, reading progress and memory cards stay on your device in local SQLite storage. No ads, no cross-app tracking, no account required.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> used only on demand for voice Scripture search and spoken memory practice via your OS speech engine; never recorded in the background or uploaded to Oriens servers.</li>
+      <li><strong>Optional Oriens+ subscriptions:</strong> processed by Google Play Billing and RevenueCat using a random on-device UUID v4 to validate and restore purchases.</li>
+      <li><strong>Optional anonymous telemetry (OFF by default):</strong> only sent if you explicitly opt in under Settings (crash envelopes to Sentry and anonymized counters to PostHog EU at <code>eu.i.posthog.com</code>; PII, notes, journal and prayers are scrubbed). Turning it off immediately erases the anonymous ID and local queue.</li>
+      <li><strong>Deletion &amp; export:</strong> export JSON/Markdown or permanently erase all local data anytime inside Settings, or contact <a href="mailto:privacidade@oriens.bible">privacidade@oriens.bible</a>.</li>
+    </ul>
+
+    <p><a href="index.html">← Voltar para Oriens</a> · <a href="terms.html">Termos de Uso / Terms of Use</a></p>
+  </main>
+</body>
+</html>

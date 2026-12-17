@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.oriens.bible",
+      "sha256_cert_fingerprints": [
+        "D1:8F:98:5E:DF:0A:02:60:A5:A6:6A:3A:C3:77:87:D4:EA:CD:33:83:5D:56:79:24:72:F2:1E:AF:C2:F2:7D:3E"
+      ]
+    }
+  }
+]

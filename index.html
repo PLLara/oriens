@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oriens — Bíblia Sagrada 100% Offline, Calma e Sem Anúncios</title>
+  <meta name="description" content="Oriens (Lucas 1:78): Bíblia 100% offline para Android com 5 traduções, busca instantânea, planos de leitura, notas, áudio e zero anúncios." />
+  <meta property="og:title" content="Oriens — Bíblia Sagrada 100% Offline" />
+  <meta property="og:description" content="5 traduções completas offline, busca instantânea, planos de leitura, notas e áudio. Zero anúncios, grátis para Android." />
+  <meta property="og:image" content="https://pllara.github.io/oriens/assets/og-banner.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pllara.github.io/oriens/" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #0B1220;
+      --surface: #13203A;
+      --surface-soft: rgba(19, 32, 58, 0.72);
+      --ink: #F6F0E2;
+      --muted: #C8C0B0;
+      --gold: #D8A24A;
+      --gold-bright: #F2D28B;
+      --line: rgba(216, 162, 74, 0.3);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #1B2C4F 0%, var(--bg) 56%);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 20px 80px; }
+    .hero {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 32px;
+      padding: 36px 32px;
+      background: linear-gradient(155deg, rgba(24, 40, 72, 0.92), rgba(11, 18, 32, 0.94));
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .hero-icon {
+      width: 112px; height: 112px; border-radius: 26px; flex-shrink: 0;
+      border: 2px solid rgba(242, 210, 139, 0.65);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 28px rgba(216, 162, 74, 0.2);
+    }
+    .hero-copy { flex: 1; min-width: 260px; }
+    .eyebrow {
+      font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase;
+      color: var(--gold-bright); margin-bottom: 6px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 5vw, 3.4rem); font-weight: 500;
+      margin: 0 0 10px; line-height: 1.05;
+    }
+    .lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 22px; max-width: 56ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(180deg, #F2D28B 0%, #D8A24A 100%);
+      color: #121826; font-weight: 700; font-size: 1rem;
+      padding: 14px 24px; border-radius: 999px; text-decoration: none;
+      box-shadow: 0 8px 24px rgba(216, 162, 74, 0.35);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.05); text-decoration: none; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(216, 162, 74, 0.12);
+      border: 1px solid rgba(216, 162, 74, 0.45);
+      color: var(--gold-bright); font-weight: 600; font-size: 0.92rem;
+      padding: 12px 18px; border-radius: 999px; text-decoration: none;
+    }
+    .btn-secondary:hover { background: rgba(216, 162, 74, 0.2); text-decoration: none; }
+    .meta-line { font-size: 0.84rem; color: #9EA4B0; margin-top: 14px; }
+    .meta-line code { color: var(--gold-bright); font-size: 0.82rem; }
+    .section-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem; font-weight: 500; color: var(--gold-bright);
+      margin: 44px 0 16px;
+    }
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+      gap: 14px;
+    }
+    .shot {
+      background: var(--surface-soft); border: 1px solid var(--line);
+      border-radius: 18px; padding: 8px; text-align: center;
+    }
+    .shot img {
+      width: 100%; height: auto; border-radius: 12px; display: block;
+    }
+    .shot span {
+      display: block; font-size: 0.82rem; color: var(--muted); padding: 8px 4px 2px;
+    }
+    .grid-2 {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px; margin-top: 28px;
+    }
+    .card {
+      background: var(--surface-soft); border: 1px solid var(--line);
+      border-radius: 18px; padding: 24px;
+    }
+    .card h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem; color: var(--gold-bright); margin: 0 0 12px; font-weight: 500;
+    }
+    ul, ol { padding-left: 20px; color: var(--muted); margin: 0; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--ink); }
+    .verify-box {
+      margin-top: 24px; padding: 18px 20px; border-radius: 14px;
+      background: rgba(8, 14, 26, 0.72); border: 1px solid rgba(216, 162, 74, 0.25);
+      font-size: 0.85rem; color: var(--muted); overflow-x: auto;
+    }
+    .verify-box code { color: var(--gold-bright); word-break: break-all; }
+    nav {
+      margin-top: 44px; padding-top: 20px;
+      border-top: 1px solid rgba(216, 162, 74, 0.25);
+      display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px;
+    }
+    a { color: var(--gold-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 18px; font-size: 13px; color: #8F8A7E; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="hero-icon" src="assets/icon.png" alt="Ícone do Oriens" />
+      <div class="hero-copy">
+        <div class="eyebrow">Lucas 1:78 · Oriens ex alto</div>
+        <h1>Oriens</h1>
+        <p class="lead">Uma Bíblia Sagrada calma, bonita e <strong>100% offline</strong>. Zero anúncios, sem exigir cadastro e com 5 traduções completas no seu bolso — mesmo no modo avião.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/PLLara/oriens/releases/download/v3.0.0/Oriens-3.0.0-arm64-signed.apk">
+            ⬇ Baixar para Android (37 MB)
+          </a>
+          <a class="btn-secondary" href="https://github.com/PLLara/oriens/releases/download/v3.0.0/Oriens-3.0.0-universal-signed.apk">
+            Versão Universal (celulares antigos)
+          </a>
+          <a class="btn-secondary" href="https://github.com/PLLara/oriens/releases/latest">
+            GitHub Releases / Obtainium
+          </a>
+        </div>
+        <div class="meta-line">
+          Versão <code>3.0.0</code> · Android 7.0+ · Pacote <code>app.oriens.bible</code> · Assinado oficialmente · Grátis e sem anúncios
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">Por dentro do Oriens</h2>
+    <section class="gallery">
+      <div class="shot">
+        <img src="assets/screenshots/01_hoje_pt.webp" alt="Tela Hoje do Oriens" loading="lazy" />
+        <span>Hoje &amp; Plano Diário</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/02_leitor_onbv_pt.webp" alt="Leitor Bíblico ONBV" loading="lazy" />
+        <span>Leitor ONBV Offline</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/03_busca_pt.webp" alt="Busca instantânea offline" loading="lazy" />
+        <span>Busca Instantânea</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/04_planos_pt.webp" alt="Planos de leitura em português" loading="lazy" />
+        <span>Planos de Leitura</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/05_atlas_3d_pt.webp" alt="Atlas Sagrado 3D" loading="lazy" />
+        <span>Atlas Sagrado 3D</span>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <h2>Sempre grátis · Always free</h2>
+        <ul>
+          <li><strong>5 Bíblias 100% offline:</strong> Nova Bíblia Viva (ONBV), Bíblia Livre (BLIVRE), Berean Standard Bible (BSB), World English Bible (WEB) e Reina-Valera 1909 (RV1909) com leitura paralela.</li>
+          <li><strong>Busca instantânea:</strong> vá direto a qualquer referência (<code>João 3:16</code>, <code>Sl 23</code>) ou busque palavras em toda a Bíblia sem internet.</li>
+          <li><strong>Planos, notas e áudio:</strong> 15+ planos guiados em português, 260 capítulos com notas revisadas, áudio em domínio público e backup local em JSON/Markdown.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Como instalar o APK no Android</h2>
+        <ol>
+          <li>Toque em <strong>Baixar para Android (37 MB)</strong> acima.</li>
+          <li>Abra o arquivo <code>Oriens-3.0.0-arm64-signed.apk</code> nas suas notificações ou na pasta <em>Downloads</em>.</li>
+          <li>Se o Android pedir permissão para instalar apps do navegador, toque em <strong>Permitir desta fonte</strong> e conclua a instalação.</li>
+        </ol>
+        <p style="font-size: 0.88rem; color: var(--muted); margin-top: 12px;">
+          Quer atualizações automáticas sem Google Play? Adicione <code>https://github.com/PLLara/oriens</code> no app gratuito <strong>Obtainium</strong>.
+        </p>
+      </div>
+    </section>
+
+    <div class="verify-box">
+      <strong>Verificação de integridade &amp; assinatura oficial (RSA-4096):</strong><br />
+      Certificado SHA-256: <code>D1:8F:98:5E:DF:0A:02:60:A5:A6:6A:3A:C3:77:87:D4:EA:CD:33:83:5D:56:79:24:72:F2:1E:AF:C2:F2:7D:3E</code><br />
+      Checksums dos APKs: <a href="https://github.com/PLLara/oriens/releases/download/v3.0.0/SHA256SUMS.txt">SHA256SUMS.txt</a>
+    </div>
+
+    <nav>
+      <a href="privacy.html">Política de Privacidade / Privacy Policy</a>
+      <a href="terms.html">Termos de Uso &amp; Licenças / Terms &amp; Licenses</a>
+      <a href="https://github.com/PLLara/oriens/releases">Todas as versões (GitHub Releases)</a>
+      <a href="mailto:contato@oriens.bible">contato@oriens.bible</a>
+    </nav>
+    <footer>© Oriens · app.oriens.bible · Offline-first, zero ads.</footer>
+  </main>
+</body>
+</html>
